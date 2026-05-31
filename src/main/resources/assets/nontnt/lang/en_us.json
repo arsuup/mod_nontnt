@@ -1,0 +1,13 @@
+{
+  "itemGroup.nontnt": "Example Mod Tab",
+  "block.nontnt.example_block": "Example Block",
+  "item.nontnt.example_item": "Example Item",
+
+  "nontnt.configuration.title": "Pas de TNT Configs",
+  "nontnt.configuration.section.nontnt.common.toml": "Pas de TNT Configs",
+  "nontnt.configuration.section.nontnt.common.toml.title": "Pas de TNT Configs",
+  "nontnt.configuration.items": "Item List",
+  "nontnt.configuration.logDirtBlock": "Log Dirt Block",
+  "nontnt.configuration.magicNumberIntroduction": "Magic Number Text",
+  "nontnt.configuration.magicNumber": "Magic Number"
+}
